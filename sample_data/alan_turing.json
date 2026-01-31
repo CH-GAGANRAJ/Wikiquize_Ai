@@ -1,0 +1,143 @@
+{
+    "title": "Alan Turing",
+    "id": 1,
+    "url": "https://en.wikipedia.org/wiki/Alan_Turing",
+    "sections": [
+      "Early life and education",
+      "Career and research",
+      "Personal life",
+      "Death",
+      "Government apology and pardon",
+      "Further reading"
+    ],
+    "quiz_data": [
+      {
+        "question": "Alan Turing is widely considered to be the father of which academic field?",
+        "options": [
+          "A) Artificial Intelligence",
+          "B) Theoretical Computer Science",
+          "C) Modern Cryptography",
+          "D) Quantum Physics"
+        ],
+        "answer": "B) Theoretical Computer Science",
+        "difficulty": "easy",
+        "explanation": "The article explicitly states, 'Turing is widely considered to be the father of theoretical computer science.'"
+      },
+      {
+        "question": "During World War II, where did Alan Turing work as a cryptanalyst to break German ciphers?",
+        "options": [
+          "A) National Physical Laboratory",
+          "B) King's College, Cambridge",
+          "C) Bletchley Park",
+          "D) Princeton University"
+        ],
+        "answer": "C) Bletchley Park",
+        "difficulty": "medium",
+        "explanation": "The text states, 'During World War II, Turing worked for the Government Code and Cypher School at Bletchley Park, Britain's codebreaking centre.'"
+      },
+      {
+        "question": "What was the name of the electromechanical machine method that Turing improved upon to help find settings for the Enigma machine?",
+        "options": [
+          "A) Automatic Computing Engine",
+          "B) Manchester Mark 1",
+          "C) Colossus",
+          "D) Polish bomba"
+        ],
+        "answer": "D) Polish bomba",
+        "difficulty": "medium",
+        "explanation": "Turing improved 'the pre-war Polish bomba method, an electromechanical machine that could find settings for the Enigma machine.'"
+      },
+      {
+        "question": "What was the primary reason for Alan Turing's prosecution in 1952?",
+        "options": [
+          "A) Espionage",
+          "B) Theft of government secrets",
+          "C) Homosexual acts",
+          "D) Scientific misconduct"
+        ],
+        "answer": "C) Homosexual acts",
+        "difficulty": "hard",
+        "explanation": "The article clearly states, 'In 1952, Turing was prosecuted for homosexual acts.'"
+      },
+      {
+        "question": "Which university granted Alan Turing his doctorate degree in 1938?",
+        "options": [
+          "A) King's College, Cambridge",
+          "B) University of Manchester",
+          "C) Princeton University",
+          "D) University of London"
+        ],
+        "answer": "C) Princeton University",
+        "difficulty": "medium",
+        "explanation": "The article mentions he 'graduated from King's College, Cambridge, and in 1938, earned a doctorate degree from Princeton University.'"
+      },
+      {
+        "question": "What significant personal event caused Turing great sorrow and spurred him to work harder on science and mathematics?",
+        "options": [
+          "A) His parents moving to India",
+          "B) The 1926 General Strike",
+          "C) The death of his friend Christopher Collan Morcom",
+          "D) Failing to gain respect from his school teachers"
+        ],
+        "answer": "C) The death of his friend Christopher Collan Morcom",
+        "difficulty": "easy",
+        "explanation": "The article states that Morcom's death 'caused Turing great sorrow. He coped with his grief by working that much harder on the topics of science and mathematics that he had shared with Morcom.'"
+      },
+      {
+        "question": "What post-war computing project did Turing design at the National Physical Laboratory?",
+        "options": [
+          "A) The Manchester computers",
+          "B) The Turing Machine",
+          "C) The Automatic Computing Engine",
+          "D) The Colossus"
+        ],
+        "answer": "C) The Automatic Computing Engine",
+        "difficulty": "medium",
+        "explanation": "After the war, Turing 'designed the Automatic Computing Engine, one of the first designs for a stored-program computer' at the National Physical Laboratory."
+      }
+    ],
+    "created_at": "2026-01-31T17:28:41.636969+05:30",
+    "summary": "Alan Mathison Turing was a highly influential English polymath, widely considered the father of theoretical computer science for his seminal work on the Turing machine. During World War II, he played a crucial role in cracking German ciphers at Bletchley Park, significantly contributing to the Allied victory. Despite his immense contributions, he was prosecuted for homosexual acts in 1952 and died tragically, but has since received posthumous recognition, apologies, and pardons for his unjust treatment, leaving a vast legacy in mathematics and computing.",
+    "key_entities": {
+      "people": [
+        "Alan Mathison Turing",
+        "Max Newman",
+        "Gordon Brown",
+        "Queen Elizabeth II",
+        "Douglas Hofstadter",
+        "Julius Mathison Turing",
+        "Ethel Sara Turing",
+        "John Ferrier Turing",
+        "Christopher Collan Morcom"
+      ],
+      "organizations": [
+        "King's College, Cambridge",
+        "Princeton University",
+        "Government Code and Cypher School",
+        "National Physical Laboratory",
+        "University of Manchester",
+        "Bank of England",
+        "Sherborne School"
+      ],
+      "locations": [
+        "London",
+        "Bletchley Park",
+        "Cambridge",
+        "Princeton",
+        "Manchester",
+        "Chatrapur, India",
+        "Hastings, United Kingdom",
+        "St Leonards-on-Sea",
+        "Guildford",
+        "Sherborne, Dorset",
+        "Dublin"
+      ]
+    },
+    "related_topics": [
+      "Turing machine",
+      "Bletchley Park",
+      "Enigma machine",
+      "History of computing",
+      "LGBT rights in the United Kingdom"
+    ]
+  }

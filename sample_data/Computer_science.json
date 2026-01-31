@@ -1,0 +1,143 @@
+{
+    "title": "Computer science",
+    "id": 2,
+    "url": "https://en.wikipedia.org/wiki/Computer_science",
+    "sections": [
+      "History",
+      "Etymology and scope",
+      "Philosophy",
+      "Fields",
+      "Discoveries",
+      "Programming paradigms",
+      "Research",
+      "Further reading"
+    ],
+    "quiz_data": [
+      {
+        "question": "What is identified as the fundamental concern of computer science?",
+        "options": [
+          "A) Designing efficient computer hardware components.",
+          "B) Determining what can and cannot be automated.",
+          "C) Developing new programming languages.",
+          "D) Managing large repositories of data."
+        ],
+        "answer": "B) Determining what can and cannot be automated.",
+        "difficulty": "easy",
+        "explanation": "The article explicitly states that 'The fundamental concern of computer science is determining what can and cannot be automated.'"
+      },
+      {
+        "question": "Who is credited with designing and constructing the first working mechanical calculator in 1623?",
+        "options": [
+          "A) Gottfried Leibniz",
+          "B) Charles Babbage",
+          "C) Wilhelm Schickard",
+          "D) Thomas de Colmar"
+        ],
+        "answer": "C) Wilhelm Schickard",
+        "difficulty": "medium",
+        "explanation": "The article states, 'Wilhelm Schickard designed and constructed the first working mechanical calculator in 1623.'"
+      },
+      {
+        "question": "Which individual wrote an algorithm to compute Bernoulli numbers, considered the first published algorithm specifically tailored for computer implementation?",
+        "options": [
+          "A) Charles Babbage",
+          "B) Ada Lovelace",
+          "C) Herman Hollerith",
+          "D) Grace Hopper"
+        ],
+        "answer": "B) Ada Lovelace",
+        "difficulty": "medium",
+        "explanation": "In 1843, during the translation of a French article on the Analytical Engine, Ada Lovelace wrote an algorithm to compute the Bernoulli numbers, which is considered the first published algorithm for a computer."
+      },
+      {
+        "question": "Which sub-discipline within Artificial Intelligence focuses on understanding and processing image and video data?",
+        "options": [
+          "A) Natural Language Processing",
+          "B) Machine Learning",
+          "C) Computer Vision",
+          "D) Computational Geometry"
+        ],
+        "answer": "C) Computer Vision",
+        "difficulty": "hard",
+        "explanation": "The article specifies, 'Within artificial intelligence, computer vision aims to understand and process image and video data.'"
+      },
+      {
+        "question": "Where was the world's first computer science degree program, the Cambridge Diploma in Computer Science, initiated?",
+        "options": [
+          "A) Purdue University",
+          "B) Columbia University",
+          "C) University of Cambridge",
+          "D) University of Copenhagen"
+        ],
+        "answer": "C) University of Cambridge",
+        "difficulty": "medium",
+        "explanation": "The article mentions, 'The world's first computer science degree program, the Cambridge Diploma in Computer Science, began at the University of Cambridge Computer Laboratory in 1953.'"
+      },
+      {
+        "question": "What term did Danish scientist Peter Naur suggest as an alternative to 'computer science' to emphasize that the discipline revolves around data and data treatment, not necessarily computers?",
+        "options": [
+          "A) Computing Science",
+          "B) Information Science",
+          "C) Datalogy",
+          "D) Data Science"
+        ],
+        "answer": "C) Datalogy",
+        "difficulty": "medium",
+        "explanation": "Peter Naur suggested the term 'datalogy' to reflect that the scientific discipline revolves around data and data treatment, while not necessarily involving computers."
+      },
+      {
+        "question": "What award is generally recognized as the highest distinction in computer science?",
+        "options": [
+          "A) The Fields Medal",
+          "B) The Turing Award",
+          "C) The Nobel Prize",
+          "D) The IEEE John von Neumann Medal"
+        ],
+        "answer": "B) The Turing Award",
+        "difficulty": "easy",
+        "explanation": "The article states, 'The Turing Award is generally recognized as the highest distinction in computer science.'"
+      }
+    ],
+    "created_at": "2026-01-31T17:37:21.504929+05:30",
+    "summary": "Computer science is the comprehensive study of computation, information, and automation, encompassing both theoretical foundations like algorithms and information theory, and applied disciplines such as hardware design and software engineering. Its core concern is to determine what processes can and cannot be automated, covering a vast array of specialized fields from artificial intelligence to computer security. The discipline has a rich history, evolving from ancient calculating aids and mechanical devices to its establishment as a distinct academic field in the mid-20th century.",
+    "key_entities": {
+      "people": [
+        "Wilhelm Schickard",
+        "Gottfried Leibniz",
+        "Thomas de Colmar",
+        "Charles Babbage",
+        "Ada Lovelace",
+        "Herman Hollerith",
+        "Percy Ludgate",
+        "Leonardo Torres Quevedo",
+        "Howard Aiken",
+        "Louis Fein",
+        "George Forsythe",
+        "Peter Naur"
+      ],
+      "organizations": [
+        "IBM",
+        "Watson Scientific Computing Laboratory",
+        "Columbia University",
+        "University of Cambridge Computer Laboratory",
+        "Purdue University",
+        "ACM (Association for Computing Machinery)",
+        "Department of Datalogy at the University of Copenhagen"
+      ],
+      "locations": [
+        "New York City",
+        "Manhattan's West Side",
+        "Paris",
+        "Cambridge",
+        "United States",
+        "Scandinavian countries"
+      ]
+    },
+    "related_topics": [
+      "Algorithms",
+      "Data Structures",
+      "Artificial Intelligence",
+      "Theory of computation",
+      "History of computing"
+    ]
+}

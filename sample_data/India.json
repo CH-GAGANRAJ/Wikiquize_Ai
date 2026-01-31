@@ -1,0 +1,156 @@
+{
+    "title": "India",
+    "id": 3,
+    "url": "https://en.wikipedia.org/wiki/India",
+    "sections": [
+      "Etymology",
+      "History",
+      "Geography",
+      "Government and politics",
+      "Economy",
+      "Demographics",
+      "Culture",
+      "Bibliography"
+    ],
+    "quiz_data": [
+      {
+        "question": "Which of the following describes India's current status regarding population and democracy according to the article?",
+        "options": [
+          "A) Second most populous country, constitutional monarchy.",
+          "B) Most populous country, world's most populous democracy.",
+          "C) Third largest by area, federal republic.",
+          "D) Most populous country, socialist state."
+        ],
+        "answer": "B) Most populous country, world's most populous democracy.",
+        "difficulty": "easy",
+        "explanation": "The article states India is 'the most populous country since 2023' and 'the world's most populous democracy'."
+      },
+      {
+        "question": "Which ancient civilization gradually emerged in the western margins of the Indus river basin during the third millennium BCE?",
+        "options": [
+          "A) Maurya Empire",
+          "B) Gupta Empire",
+          "C) Indus Valley Civilisation",
+          "D) Vijayanagara Empire"
+        ],
+        "answer": "C) Indus Valley Civilisation",
+        "difficulty": "easy",
+        "explanation": "The text mentions 'settled life emerged on the subcontinent in the western margins of the Indus river basin 9,000 years ago, evolving gradually into the Indus Valley Civilisation of the third millennium BCE'."
+      },
+      {
+        "question": "By 400 BCE, which two religious/philosophical movements had arisen, proclaiming social orders unlinked to heredity?",
+        "options": [
+          "A) Hinduism and Sikhism",
+          "B) Islam and Christianity",
+          "C) Buddhism and Jainism",
+          "D) Zoroastrianism and Judaism"
+        ],
+        "answer": "C) Buddhism and Jainism",
+        "difficulty": "medium",
+        "explanation": "The article states, 'By 400 BCE, caste had emerged within Hinduism, and Buddhism and Jainism had arisen, proclaiming social orders unlinked to heredity'."
+      },
+      {
+        "question": "When did British Crown rule officially begin in India, replacing the British East India Company's rule?",
+        "options": [
+          "A) 1757",
+          "B) 1858",
+          "C) 1920",
+          "D) 1947"
+        ],
+        "answer": "B) 1858",
+        "difficulty": "medium",
+        "explanation": "The article explicitly states, 'British Crown rule began in 1858'."
+      },
+      {
+        "question": "What significant event accompanied the partition of the British Indian Empire into India and Pakistan in 1947?",
+        "options": [
+          "A) A period of rapid economic expansion and peace.",
+          "B) The emergence of a nationalist movement.",
+          "C) A large-scale loss of life and an unprecedented migration.",
+          "D) The codification of Classical Sanskrit."
+        ],
+        "answer": "C) A large-scale loss of life and an unprecedented migration.",
+        "difficulty": "easy",
+        "explanation": "The text notes, 'A large-scale loss of life and an unprecedented migration accompanied the partition'."
+      },
+      {
+        "question": "From which Classical language does the English proper noun 'India' derive most immediately?",
+        "options": [
+          "A) Sanskrit",
+          "B) Ancient Greek",
+          "C) Old Persian",
+          "D) Classical Latin"
+        ],
+        "answer": "D) Classical Latin",
+        "difficulty": "medium",
+        "explanation": "According to the article, 'the English proper noun 'India' derives most immediately from the Classical Latin India'."
+      },
+      {
+        "question": "Which of these is NOT listed as a socio-economic challenge India faces in the modern era?",
+        "options": [
+          "A) Gender inequality",
+          "B) Child malnutrition",
+          "C) High military expenditure",
+          "D) Rising levels of air pollution"
+        ],
+        "answer": "C) High military expenditure",
+        "difficulty": "hard",
+        "explanation": "The article lists gender inequality, child malnutrition, and rising air pollution as challenges, while high military expenditure is mentioned as a characteristic, not explicitly a challenge in the same context."
+      }
+    ],
+    "created_at": "2026-01-31T17:53:56.575922+05:30",
+    "summary": "India, officially the Republic of India, is the most populous country and democracy in South Asia, known for its vast geographical diversity and rich historical tapestry. Its history spans from ancient civilizations like the Indus Valley to major empires, British colonial rule, and independence in 1947. Today, India is a federal republic, a fast-growing major economy, and a nuclear-weapon state, actively navigating socio-economic challenges while embracing its pluralistic, multilingual, and multi-ethnic society.",
+    "key_entities": {
+      "people": [
+        "Pāṇini"
+      ],
+      "organizations": [
+        "British East India Company",
+        "Maurya Empire",
+        "Gupta Empires",
+        "Delhi Sultanate",
+        "Vijayanagara Empire",
+        "Mughal Empire"
+      ],
+      "locations": [
+        "South Asia",
+        "Indian Ocean",
+        "Arabian Sea",
+        "Bay of Bengal",
+        "Pakistan",
+        "China",
+        "Nepal",
+        "Bhutan",
+        "Bangladesh",
+        "Myanmar",
+        "Sri Lanka",
+        "Maldives",
+        "Andaman and Nicobar Islands",
+        "Thailand",
+        "Indonesia",
+        "Africa",
+        "Indian subcontinent",
+        "Indus river basin",
+        "South India",
+        "Southeast Asia",
+        "Central Asia",
+        "Punjab",
+        "Mehrgarh",
+        "Balochistan",
+        "Mohenjo-daro",
+        "Harappa",
+        "Dholavira",
+        "Ganweriwala",
+        "Rakhigarhi",
+        "Ganges river plain",
+        "North India"
+      ]
+    },
+    "related_topics": [
+      "History of India",
+      "Indus Valley Civilisation",
+      "British Raj",
+      "Partition of India",
+      "Geography of India"
+    ]
+}
